@@ -55,33 +55,20 @@ public static class Produksi {
 // 1. Membuat main() untuk membuat instance
     public static void main(String[] args) {
         
-        KonveksiBoneka konveksiUtama = new KonveksiBoneka(
-            "Pabrik Boneka Kuda", 
-            "Jakarta", 
-            "Boneka Wisuda"
-        );
+        KonveksiBoneka konveksiUtama = new KonveksiBoneka("Pabrik Boneka Engineer", "Jakarta", "Boneka Pancasila");
         
         konveksiUtama.tampilkanInfoKonveksi();
 
         // 2. Menampilkan hasil info konveksi dan produksi.
-        
         System.out.println("--- Info Pesanan 1 ---");
-        KonveksiBoneka.Produksi pesanan1 = new KonveksiBoneka.Produksi(
-            "Surya", 
-            150, 
-            7, 
-            45000.0
-        );
+        KonveksiBoneka.Produksi pesanan1 = new KonveksiBoneka.Produksi("Surya", 150, 7, 45000.0);
+
         // Menampilkan hasil pesanan 1
         pesanan1.tampilkanProduksi();
 
         System.out.println("\n--- Info Pesanan 2 ---");
-        KonveksiBoneka.Produksi pesanan2 = new KonveksiBoneka.Produksi(
-            "Sempurna", 
-            75, 
-            4, 
-            52000.0
-        );
+        KonveksiBoneka.Produksi pesanan2 = new KonveksiBoneka.Produksi("Michelle", 75, 4, 52000.0);
+        
         // Menampilkan hasil pesanan 2
         pesanan2.tampilkanProduksi();
 
